@@ -23,7 +23,8 @@
         $(document).ready(function (){
             if(navigator.userAgent.toLowerCase().indexOf("android") > -1){
                 // window.location.href = 'http://play.google.com/store/apps/details?id=com.clozetterewards';
-                window.location.href= "market://details?id=com.clozetterewards";
+                // window.location.href= "market://details?id=com.clozetterewards";
+                window.location = "market://details?id=com.clozetterewards";
             } else {
                 window.location.href = 'https://clozetterewards.com';
             }
